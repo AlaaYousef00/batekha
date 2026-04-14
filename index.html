@@ -1,0 +1,164 @@
+<!doctype html>
+<html class="no-js" lang="en">
+<head>
+    <meta charset="utf-8">   
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">                                                   
+    <meta name="description" content="Aida Personal Blog Theme">  
+    <title>one page template</title>
+    <!-- Icon Website -->
+    <link rel="icon" href="images/icon-logo.png">    
+    <!-- bootstrap 4+ -->
+    <link type="text/css" rel="stylesheet" href="css/bootstrap.min.css">
+    <!-- Theme Style -->
+    <link type="text/css" rel="stylesheet" href="css/style.css">
+    <!-- aos Style for scroll fire -->
+    <link type="text/css" rel="stylesheet" href="css/aos.css">
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="css/all.min.css">
+    <!-- jquery -->
+    <script type="text/javascript" src="js/jquery-3.3.1.min.js"></script>
+    <!-- bootstrap javascript -->
+    <script type="text/javascript" src="js/bootstrap.min.js"></script>
+    <!-- aos scroll fire -->
+    <script type="text/javascript" src="js/aos.js"></script>
+    <!-- Theme Script -->
+    <script type="text/javascript" src="js/style.js"></script>
+    <!-- Style for preload -->
+        <style>
+        body{
+            overflow: hidden;
+        }
+	.preloader{
+		width:100%;
+		height:100%;
+		position:fixed;
+		z-index:999999999;	
+		background: #ee2357;
+		top: 0;
+        display: flex;
+        align-items: center;
+	}   
+    .spinner {
+      margin: 100px auto 0;
+      width: 70px;
+      text-align: center;
+    }
+
+    .spinner > div {
+      width: 18px;
+      height: 18px;
+      background-color: #fff;
+
+      border-radius: 100%;
+      display: inline-block;
+      -webkit-animation: sk-bouncedelay 1.4s infinite ease-in-out both;
+      animation: sk-bouncedelay 1.4s infinite ease-in-out both;
+    }
+
+    .spinner .bounce1 {
+      -webkit-animation-delay: -0.32s;
+      animation-delay: -0.32s;
+    }
+
+    .spinner .bounce2 {
+      -webkit-animation-delay: -0.16s;
+      animation-delay: -0.16s;
+    }
+
+    @-webkit-keyframes sk-bouncedelay {
+      0%, 80%, 100% { -webkit-transform: scale(0) }
+      40% { -webkit-transform: scale(1.0) }
+    }
+
+    @keyframes sk-bouncedelay {
+      0%, 80%, 100% { 
+        -webkit-transform: scale(0);
+        transform: scale(0);
+      } 40% { 
+        -webkit-transform: scale(1.0);
+        transform: scale(1.0);
+      }
+    }
+
+    @keyframes sk-cubeGridScaleDelay {
+      0%, 70%, 100% {
+        -webkit-transform: scale3D(1, 1, 1);
+                transform: scale3D(1, 1, 1);
+      } 35% {
+        -webkit-transform: scale3D(0, 0, 1);
+                transform: scale3D(0, 0, 1);
+      } 
+    } 
+        
+    </style>
+    <script type="text/javascript">
+
+        $(window).on('load',function(){
+
+            $(".preloader .spinner").fadeOut(2,function(){
+                $(this).parent().fadeOut(2,function(){
+                    $(this).remove();
+                    $("body").css("overflow","auto");
+                });	
+            });
+        });
+
+    </script>    
+</head>
+<body>
+    <!-- Start Preloader -->
+    <div class="preloader">
+        <div class="spinner">
+          <div class="bounce1"></div>
+          <div class="bounce2"></div>
+          <div class="bounce3"></div>
+        </div>   
+    </div>
+    <!-- Start Header -->
+    <header id="header">
+        <div id="particles-js">
+            <div class="lets">
+                <h1>You Can Create Your Own Work<span>With US</span></h1>
+                <h1>This template support English, العربية, עברית, فارسى and all language</h1>
+                <a href="">let's start</a>
+            </div>
+        </div>
+    </header>
+    <!--End Header -->
+
+        <!-- Start Section Blog -->
+        <section class="blog" id="blog">
+            <h2 class="title">demos</h2>
+            <div class="container">
+                <div class="row">
+                    <!-- Start Post -->
+                    <div class="col-12 col-md-6 offset-md-3" data-aos="fade-up" data-aos-anchor-placement="bottom-bottom" data-aos-once="true">
+                        <article class="post-box">
+                            <a href="Aida/default demo/index.html"><img src="images/default%20demo.jpg" alt="template"></a>
+                            <div class="info">
+                                <h2><a href="Aida/default demo/index.html">default demo</a></h2>
+                                <a href="Aida/default demo/index.html" class="LTR">LTR</a><a href="Aida/default demo - RTL/index.html" class="RTL">RTL</a>
+                            </div>
+                        </article>
+                    </div>
+                    <!-- End Post -->
+
+                    
+                </div>
+            </div>
+        </section>
+        <!-- End Section Blog -->   
+    
+    <!-- Start Footer -->
+    <footer>
+        <h2>©2018 All Right Reversed</h2>
+    </footer>
+    <!-- End Footer --> 
+    <script>
+        AOS.init();
+    </script>
+<!-- scripts -->
+<script src="js/particles.js"></script>
+<script src="js/app.js"></script>    
+</body>
+</html>
